@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Әдет трекері</string>
+
+    <string name="back">Артқа</string>
+    <string name="save">Сақтау</string>
+    <string name="cancel">Бас тарту</string>
+    <string name="send">Жіберу</string>
+    <string name="done">орындалды</string>
+    <string name="not_done">орындалмады</string>
+    <string name="days_count">%1$d күн</string>
+    <string name="days_of">%1$d / %2$d күн</string>
+    <string name="date_range">%1$s – %2$s</string>
+
+    <string name="tab_today">Бүгін</string>
+    <string name="tab_habits">Әдеттер</string>
+    <string name="tab_focus">Фокус</string>
+    <string name="tab_calendar">Күнтізбе</string>
+    <string name="tab_stats">Есеп</string>
+
+    <string name="onboarding_title">Күніңізді бір шеңберге жинаңыз</string>
+    <string name="onboarding_text">Әр әдет шеңбердің бір бөлігі. Белгілесеңіз, ол өз түсімен боялады. Бәрі боялса, күн толық болады.</string>
+    <string name="onboarding_name">Сізді қалай атаймыз?</string>
+    <string name="start">Бастау</string>
+
+    <string name="greeting_morning">Қайырлы таң</string>
+    <string name="greeting_day">Қайырлы күн</string>
+    <string name="greeting_evening">Қайырлы кеш</string>
+    <string name="home_progress">Орындалды: %1$d / %2$d</string>
+    <string name="full_streak">Толық күн қатарынан: %1$d</string>
+    <string name="full_streak_none">Бүгін бәрін орындап, серияны бастаңыз</string>
+    <string name="home_empty_title">Әзірге әдет жоқ</string>
+    <string name="home_empty_text">Алғашқы әдетіңізді қосып, серияны бүгін бастаңыз.</string>
+    <string name="add_habit">Әдет қосу</string>
+    <string name="mark_habit">%1$s: белгілеу</string>
+    <string name="streak_none">Серия әлі басталған жоқ</string>
+
+    <string name="habits_title">Әдеттерім</string>
+    <string name="habits_count">%1$d әдет</string>
+    <string name="this_week">Осы апта</string>
+    <string name="week_marks">Осы аптада %1$d күн орындалды</string>
+
+    <string name="quote_title">Күн цитатасы</string>
+    <string name="quote_date">Күн цитатасы, %1$s</string>
+    <string name="quote_open">Цитатаны ашу</string>
+    <string name="quote_another">Басқа цитата</string>
+    <string name="quote_source">Дереккөз: ZenQuotes API</string>
+    <string name="quote_loading">Цитата жүктелуде…</string>
+    <string name="quote_offline_cached">Интернет жоқ. Соңғы сақталған цитата көрсетілді.</string>
+    <string name="quote_no_network">Цитатаны жүктеу үшін интернет керек</string>
+    <string name="quote_timeout">Сервер жауап бермеді. Қайталап көріңіз.</string>
+    <string name="quote_empty">Сервер бос жауап қайтарды. Қайталап көріңіз.</string>
+    <string name="quote_too_many">Сұрау тым көп. Жарты минуттан кейін қайталаңыз.</string>
+    <string name="quote_server_error">Сервер қатесі. Кейінірек қайталап көріңіз.</string>
+
+    <string name="new_habit">Жаңа әдет</string>
+    <string name="edit_habit">Әдетті өңдеу</string>
+    <string name="habit_name">Атауы</string>
+    <string name="habit_description">Сипаттамасы (міндетті емес)</string>
+    <string name="habit_color">Түсі</string>
+    <string name="habit_icon">Белгішесі</string>
+    <string name="error_name_empty">Атауын жазыңыз</string>
+    <string name="delete_habit">Әдетті өшіру</string>
+    <string name="delete_confirm_title">Әдетті өшіресіз бе?</string>
+    <string name="delete_confirm_text">Оның бүкіл тарихы да өшеді. Бұл әрекетті қайтару мүмкін емес.</string>
+    <string name="delete">Өшіру</string>
+
+    <string name="color_blue">Көк</string>
+    <string name="color_teal">Көгілдір</string>
+    <string name="color_coral">Маржан</string>
+    <string name="color_plum">Күлгін</string>
+    <string name="color_gold">Алтын</string>
+    <string name="color_green">Жасыл</string>
+    <string name="icon_book">Кітап</string>
+    <string name="icon_water">Су</string>
+    <string name="icon_run">Жүгіру</string>
+    <string name="icon_sleep">Ұйқы</string>
+    <string name="icon_write">Жазу</string>
+    <string name="icon_nature">Табиғат</string>
+    <string name="icon_health">Денсаулық</string>
+    <string name="icon_music">Музыка</string>
+
+    <string name="stats_longest">Ең ұзақ серия</string>
+    <string name="stats_total">Барлық күн</string>
+    <string name="mark_today">Орындадым</string>
+    <string name="day_done">%1$s: орындалды</string>
+    <string name="day_missed">%1$s: орындалмады</string>
+
+    <string name="stats_title">Есеп</string>
+    <string name="period_month">Ай</string>
+    <string name="chart_day">%1$s: %2$d / %3$d орындалды</string>
+    <string name="full_longest">Ең ұзақ толық серия</string>
+    <string name="stats_by_habit">Әдеттер бойынша</string>
+
+    <string name="full_day">Толық күн</string>
+    <string name="calendar_no_habits">Бұл күні әдет болған жоқ</string>
+
+    <string name="settings_title">Баптаулар</string>
+    <string name="your_name">Есіміңіз</string>
+    <string name="not_set">Жазылмаған</string>
+    <string name="section_reminder">Еске салу</string>
+    <string name="reminder_title">Күнделікті еске салу</string>
+    <string name="reminder_text">Орындалмаған әдет қалса ғана келеді</string>
+    <string name="reminder_time">Уақыты</string>
+    <string name="reminder_test">Сынақ хабарламасы</string>
+    <string name="permission_denied">Хабарламаға рұқсат жоқ. Оны телефон баптауынан қосыңыз.</string>
+    <string name="open_settings">Баптауды ашу</string>
+    <string name="section_theme">Көрінісі</string>
+    <string name="theme_system">Жүйе</string>
+    <string name="theme_light">Ашық</string>
+    <string name="theme_dark">Қараңғы</string>
+    <string name="section_about">Қолданба туралы</string>
+    <string name="version">Нұсқасы</string>
+    <string name="quotes">Цитаталар</string>
+    <string name="quotes_provider">ZenQuotes API</string>
+
+    <string name="notification_title">Әдеттеріңізді ұмытпаңыз</string>
+    <string name="notification_text">Бүгін қалған әдет: %1$d</string>
+    <string name="notification_test_text">Хабарлама дұрыс жұмыс істеп тұр</string>
+
+    <string name="previous">Алдыңғы</string>
+    <string name="next">Келесі</string>
+    <string name="share">Бөлісу</string>
+    <string name="great">Тамаша!</string>
+    <string name="decrease">Азайту</string>
+    <string name="increase">Көбейту</string>
+
+    <string name="unit_times">рет</string>
+    <string name="unit_ml">мл</string>
+    <string name="unit_glasses">стақан</string>
+    <string name="unit_minutes">минут</string>
+    <string name="unit_km">км</string>
+    <string name="unit_steps">қадам</string>
+    <string name="unit_pages">бет</string>
+
+    <string name="filter_all">Бәрі</string>
+    <string name="filter_left">Қалғаны</string>
+    <string name="filter_done">Орындалғаны</string>
+    <string name="nothing_left">Бұл күнге ештеңе қалмады 🎉</string>
+    <string name="nothing_done">Әзірге орындалған әдет жоқ</string>
+    <string name="progress_full">Керемет, күн толық!</string>
+    <string name="progress_going">Жақсы, жалғастырыңыз</string>
+    <string name="progress_start">Бірінші қадамнан бастайық</string>
+
+    <string name="note">Жазба</string>
+    <string name="note_hint">Мысалы: бүгін 5 км жүгірдім</string>
+    <string name="notes">Жазбалар</string>
+    <string name="open_details">Күнтізбе мен статистика</string>
+    <string name="fill_today">Бүгінгіні толтыру</string>
+
+    <string name="templates">Дайын үлгілер</string>
+    <string name="template_water">Су ішу</string>
+    <string name="template_reading">Кітап оқу</string>
+    <string name="template_yoga">Йога</string>
+    <string name="template_walk">Серуендеу</string>
+    <string name="template_run">Жүгіру</string>
+    <string name="template_sleep">Ерте ұйықтау</string>
+    <string name="habit_goal">Күндік мақсат</string>
+    <string name="goal_per_day">Мақсат, %1$s</string>
+    <string name="goal_step">Бір басу, %1$s</string>
+    <string name="error_goal">Мақсат 1-ден кем болмауы, ал бір басу мақсаттан аспауы керек</string>
+    <string name="remind_every_day">Күн сайын еске салу</string>
+
+    <string name="stats_current">Қазіргі серия</string>
+    <string name="stats_amount">Барлығы жиналды</string>
+    <string name="month_success">Бұл айда %1$d / %2$d күн орындалды</string>
+    <string name="year_status">%1$d жыл</string>
+    <string name="year_description">%1$d жыл: %2$d күн орындалды</string>
+
+    <string name="achievements">Жетістіктер</string>
+    <string name="achievements_text">Әдетті 7, 30 және 100 күн қатарынан орындасаңыз, белгі ашылады.</string>
+    <string name="badges_count">Ашылғаны: %1$d / %2$d</string>
+    <string name="badge_earned">%1$d күндік белгі ашылды</string>
+    <string name="badge_locked">%1$d күндік белгі әлі жабық</string>
+    <string name="next_badge">%1$d күндік белгіге %2$d күн қалды</string>
+    <string name="all_badges">Барлық белгі ашылды</string>
+    <string name="celebration_title">%1$d күн қатарынан!</string>
+    <string name="milestone_title">%1$s %2$d күн қатарынан!</string>
+    <string name="milestone_text">«%1$s» әдетінде жаңа жетістік ашылды.</string>
+
+    <string name="period_week">Апта</string>
+    <string name="period_year">Жыл</string>
+    <string name="year_title">%1$d жыл</string>
+    <string name="best_day">Үздік күн</string>
+    <string name="best_month">Үздік ай</string>
+    <string name="total_percent">Орындалуы</string>
+    <string name="total_full_days">Толық күн</string>
+    <string name="total_marks">Барлық белгі</string>
+
+    <string name="focus_time">Уақыты</string>
+    <string name="focus_countdown">Кері санақ</string>
+    <string name="focus_stopwatch">Секундомер</string>
+    <string name="focus_sound">Дыбысы</string>
+    <string name="focus_habit">Қай әдетке қосылсын?</string>
+    <string name="focus_no_habit">Әдетсіз</string>
+    <string name="focus_memo">Не істейсіз? (міндетті емес)</string>
+    <string name="focus_memo_hint">Мысалы: Kotlin қайталау</string>
+    <string name="focus_recent">Соңғы сессиялар</string>
+    <string name="focus_today">Бүгін %1$d минут</string>
+    <string name="focus_running">Фокус жүріп жатыр</string>
+    <string name="focus_paused">Кідірді</string>
+    <string name="focus_finished">Фокус аяқталды 🎉</string>
+    <string name="focus_finished_text">%1$d минут зейін қойдыңыз. Енді демалыңыз.</string>
+    <string name="focus_pause">Кідірту</string>
+    <string name="focus_resume">Жалғастыру</string>
+    <string name="focus_stop">Тоқтату</string>
+    <string name="minutes_count">%1$d мин</string>
+    <string name="sound_silent">🔇 Дыбыссыз</string>
+    <string name="sound_rain">🌧 Жаңбыр</string>
+    <string name="sound_ocean">🌊 Теңіз</string>
+    <string name="sound_wind">🍃 Жел</string>
+    <string name="sound_forest">🐦 Орман</string>
+    <string name="sound_fire">🔥 От</string>
+    <string name="sound_storm">⛈ Найзағай</string>
+    <string name="sound_night">🦗 Түн</string>
+    <string name="sound_tick">⏱ Тық-тық</string>
+    <string name="sound_custom">🎵 Өз дыбысым</string>
+
+    <string name="favorites">Таңдаулы цитаталар</string>
+    <string name="favorites_count">💖 Таңдаулылар: %1$d</string>
+    <string name="favorites_empty">Ұнаған цитатадағы жүрекшені басыңыз, ол осында сақталады.</string>
+    <string name="favorite_add">Таңдаулыға қосу</string>
+    <string name="favorite_remove">Таңдаулыдан алу</string>
+
+    <string name="channel_name">Әдеттерді еске салу</string>
+    <string name="channel_achievement">Жетістіктер</string>
+    <string name="channel_focus">Фокус таймері</string>
+    <string name="channel_focus_done">Фокус аяқталды</string>
+    <string name="notification_habit">Бүгінгі белгіні қоятын уақыт</string>
+
+    <string name="widget_today">Бүгінгі әдеттер</string>
+    <string name="widget_ring">Күн шеңбері</string>
+    <string name="widget_week">Апта кестесі</string>
+    <string name="widget_month">Ай күнтізбесі</string>
+
+    <string name="color_rose">Қызғылт</string>
+    <string name="color_indigo">Индиго</string>
+    <string name="icon_yoga">Йога</string>
+    <string name="icon_walk">Серуен</string>
+    <string name="icon_food">Тамақ</string>
+    <string name="icon_study">Оқу</string>
+    <string name="icon_art">Сурет</string>
+    <string name="icon_clean">Тазалық</string>
+    <string name="icon_money">Ақша</string>
+    <string name="icon_heart">Жүрек</string>
+
+    <string-array name="months_short">
+        <item>қаң</item>
+        <item>ақп</item>
+        <item>нау</item>
+        <item>сәу</item>
+        <item>мам</item>
+        <item>мау</item>
+        <item>шіл</item>
+        <item>там</item>
+        <item>қыр</item>
+        <item>қаз</item>
+        <item>қар</item>
+        <item>жел</item>
+    </string-array>
+    <string-array name="weekdays">
+        <item>дүйсенбі</item>
+        <item>сейсенбі</item>
+        <item>сәрсенбі</item>
+        <item>бейсенбі</item>
+        <item>жұма</item>
+        <item>сенбі</item>
+        <item>жексенбі</item>
+    </string-array>
+    <string-array name="weekdays_short">
+        <item>Дс</item>
+        <item>Сс</item>
+        <item>Ср</item>
+        <item>Бс</item>
+        <item>Жм</item>
+        <item>Сн</item>
+        <item>Жс</item>
+    </string-array>
+    <string-array name="months">
+        <item>қаңтар</item>
+        <item>ақпан</item>
+        <item>наурыз</item>
+        <item>сәуір</item>
+        <item>мамыр</item>
+        <item>маусым</item>
+        <item>шілде</item>
+        <item>тамыз</item>
+        <item>қыркүйек</item>
+        <item>қазан</item>
+        <item>қараша</item>
+        <item>желтоқсан</item>
+    </string-array>
+</resources>

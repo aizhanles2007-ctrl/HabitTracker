@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.HabitTracker" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Алғашқы кадрға дейін көрінетін фон: ақ жарқыл болмауы керек. -->
+        <item name="android:windowBackground">@color/window_background</item>
+    </style>
+</resources>
