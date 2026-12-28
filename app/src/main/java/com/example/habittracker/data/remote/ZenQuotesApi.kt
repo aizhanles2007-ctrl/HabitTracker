@@ -21,6 +21,8 @@ interface ZenQuotesApi {
 fun createZenQuotesApi(): ZenQuotesApi {
     val client = OkHttpClient.Builder()
         .callTimeout(10, TimeUnit.SECONDS)
+        .connectTimeout(10, TimeUnit.SECONDS)
+        .readTimeout(10, TimeUnit.SECONDS)
         .build()
     val json = Json { ignoreUnknownKeys = true }
 
