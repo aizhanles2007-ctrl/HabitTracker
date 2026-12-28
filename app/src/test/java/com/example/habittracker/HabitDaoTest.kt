@@ -172,4 +172,13 @@ class HabitDaoTest {
         focus.insert(FocusSessionEntity(date = "2027-02-28", minutes = 5, memo = "", habitName = null))
         assertEquals(35, focus.observeMinutes(today).first())
     }
+    @Test
+    fun `habit count returns correct number`() = runBlocking {
+        assertEquals(0, dao.getHabitCount())
+
+        saveHabit("Reading")
+        saveHabit("Sport")
+
+        assertEquals(2, dao.getHabitCount())
+    }
 }

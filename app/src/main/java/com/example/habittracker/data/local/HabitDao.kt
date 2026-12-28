@@ -11,6 +11,8 @@ interface HabitDao {
 
     @Query("SELECT * FROM habits ORDER BY id")
     fun observeHabits(): Flow<List<HabitEntity>>
+    @Query("SELECT COUNT(*) FROM habits")
+    suspend fun getHabitCount(): Int
 
     @Query("SELECT * FROM habits WHERE id = :habitId")
     suspend fun getHabit(habitId: Long): HabitEntity?

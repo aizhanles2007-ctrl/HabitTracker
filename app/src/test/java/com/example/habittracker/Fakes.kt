@@ -33,7 +33,9 @@ class FakeHabitDao : HabitDao {
     val completions = MutableStateFlow<List<CompletionEntity>>(emptyList())
 
     override fun observeHabits(): Flow<List<HabitEntity>> = habits
-
+    override suspend fun getHabitCount(): Int {
+        return habits.value.size
+    }
     override suspend fun getHabit(habitId: Long): HabitEntity? =
         habits.value.find { it.id == habitId }
 
